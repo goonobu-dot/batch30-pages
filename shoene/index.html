@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja" data-app="shoene">
+<head>
+<meta charset="UTF-8">
+<title>省エネ書類ノート｜案件×書類種別の版管理と是正写真証跡</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="省エネ書類ノートは、省エネ基準適合証明書類を書類種別ごとに版管理し、是正前後の写真とともに最新版を確定する証跡管理アプリです。">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><span class="dot"></span>goonobu Apps</a>
+    <nav class="topnav">
+      <a href="../index.html">アプリ一覧</a>
+      <a href="privacy.html">プライバシー</a>
+      <a href="mailto:goonobu@gmail.com">サポート</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <div class="icon-tile"></div>
+  <h1>省エネ書類ノート</h1>
+  <p class="subtitle">案件×書類種別の版管理と是正写真証跡</p>
+  <p class="lede">
+    案件ごとの省エネ基準適合証明書類を書類種別ごとに版管理し、是正前後の写真とともに最新版を確定する証跡管理ツールです（省エネ計算は行いません）。
+  </p>
+  <div class="pill-row">
+    <span class="pill">完全オフライン</span>
+    <span class="pill">買い切り</span>
+    <span class="pill">7日間無料試用</span>
+    <span class="pill">アカウント登録不要</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section class="block">
+    <h2>できること</h2>
+    <ul class="feature-list">
+      <li><strong>書類種別ごとの版スタック</strong>draft→confirmed→supersededの一方向遷移。書類種別ごとにconfirmedは常に0または1件のみで、新版確定と旧版失効は同一トランザクションで処理します。</li>
+      <li><strong>版比較は表面情報のみ</strong>ファイル名・日時・利用者記入メモを対比表示し、内容の自動差分解析は行いません。</li>
+      <li><strong>是正写真ペアは版に紐づけ</strong>是正前/是正後の写真を特定の版に紐づけて記録し、版がsupersededになっても履歴として残ります。</li>
+      <li><strong>確定時に不変スナップショット</strong>confirmed確定時、案件情報・版番号・ファイルハッシュ・写真ハッシュを1つのConfirmedSnapshotとして複製保存し、以後の編集で確定PDFの内容は変わりません。</li>
+      <li><strong>PDF「省エネ書類版管理記録」</strong>案件情報、書類種別ごとの版履歴、最新確定版情報、是正写真ペアをまとめます。</li>
+    </ul>
+    <div class="note-box disclaimer">
+      本アプリは省エネ基準計算、一次エネルギー消費量算定、基準適合可否の判断を一切行いません。建築確認申請・省エネ適合性判定の受理・審査通過も保証せず、書類内容の数値的な自動差分解析・改ざん検知アルゴリズムも実装していません（ハッシュ表示は確認補助に限定します）。
+    </div>
+  </section>
+
+  <section class="block" id="pricing">
+    <h2>価格と試用</h2>
+    <div class="price-card">
+      <div class="sub">買い切り（自動更新なし）</div>
+      <div class="amount">¥3,980</div>
+      <p>無料でダウンロードでき、初回起動から7日間（168時間）はすべての機能をお試しいただけます。試用後は非消耗型のアプリ内課金¥3,980を一度購入することで永久に解除できます。同じApple Accountで購入済みの場合は「購入を復元」から再解錠できます。</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>プライバシー</h2>
+    <p>案件情報、書類種別ごとの版履歴、是正写真、確定スナップショットはすべて端末内に保存されます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+  </section>
+
+  <section class="block">
+    <h2>サポート</h2>
+    <p>ご質問、機能のご要望、記録に関するお問い合わせ: <a href="mailto:goonobu@gmail.com">goonobu@gmail.com</a></p>
+  </section>
+
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-links">
+      <a href="../index.html">アプリ一覧</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="mailto:goonobu@gmail.com">goonobu@gmail.com</a>
+    </div>
+    <p>省エネ書類ノートは独立した証跡管理ツールであり、所管行政庁その他の行政機関から提供、監修、公認を受けたものではありません。</p>
+  </div>
+</footer>
+
+</body>
+</html>
